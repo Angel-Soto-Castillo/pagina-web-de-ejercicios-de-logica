@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío de Lógica Automotriz</title>
+
+    <!-- Bootstrap 5.3.3 CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Enlace a tu hoja de estilos personalizada -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header class="header-section">
+        <div class="container">
+            <h1>🚗 Bienvenido al Desafío de Lógica con Estilo Automotriz</h1>
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=2070&auto=format&fit=crop" alt="Auto deportivo moderno" class="car-image">
+            <p class="lead col-md-8 mx-auto">
+                "Explora 4 desafíos de lógica de programación diseñados para estimular tu mente y mejorar tus habilidades técnicas. ¡Prepárate para pensar como un verdadero desarrollador!"
+            </p>
+        </div>
+    </header>
+
+    <!-- Sección de Desafíos -->
+    <main class="container">
+        <div class="row gy-4">
+            <!-- Card 1: Números Primos -->
+            <div class="col-lg-3 col-md-6">
+                <div class="challenge-card text-center">
+                    <div class="card-body">
+                        <h4 class="card-title text-info">🧮 1. Números Primos</h4>
+                        <p class="card-text">Muestra todos los números primos entre dos valores que digites.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-info w-100 wave-btn fw-bold" data-bs-toggle="modal" data-bs-target="#primosModal">🔍 Ver solución</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Serie Fibonacci -->
+            <div class="col-lg-3 col-md-6">
+                <div class="challenge-card text-center">
+                    <div class="card-body">
+                        <h4 class="card-title text-warning">🧠 2. Serie Fibonacci</h4>
+                        <p class="card-text">Genera la serie Fibonacci hasta el número límite que indiques.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-warning w-100 wave-btn fw-bold text-dark" data-bs-toggle="modal" data-bs-target="#fibonacciModal">🔍 Ver solución</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Cálculo de IMC -->
+            <div class="col-lg-3 col-md-6">
+                <div class="challenge-card text-center">
+                    <div class="card-body">
+                        <h4 class="card-title text-success">⚙️ 3. Cálculo de IMC</h4>
+                        <p class="card-text">Calcula el Índice de Masa Corporal usando peso (lbs) y altura (m).</p>
+                    </div>
+                     <div class="card-footer">
+                        <button class="btn btn-success w-100 wave-btn fw-bold" data-bs-toggle="modal" data-bs-target="#imcModal">🔍 Ver solución</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Palabra Palíndroma -->
+            <div class="col-lg-3 col-md-6">
+                <div class="challenge-card text-center">
+                    <div class="card-body">
+                        <h4 class="card-title text-danger">🔄 4. Palabra Palíndroma</h4>
+                        <p class="card-text">Verifica si una palabra o frase es un palíndromo.</p>
+                    </div>
+                     <div class="card-footer">
+                        <button class="btn btn-danger w-100 wave-btn fw-bold" data-bs-toggle="modal" data-bs-target="#palindromoModal">🔍 Ver solución</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="text-white-50">
+        <div class="container">
+            <p class="mb-0">🤖 Materia: Inteligencia Artificial | Sección 710 | Proyecto generado con prompt personalizado por angel soto</p>
+        </div>
+    </footer>
+
+
+    <!-- ======================= MODALES (ESTRUCTURA HTML) ======================= -->
+    
+    <!-- Modal 1: Números Primos -->
+    <div class="modal fade" id="primosModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-info">Solución: Números Primos</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="nav nav-tabs" id="primosTab" role="tablist">
+                        <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#primo-solucion" type="button">Solución</button></li>
+                        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#primo-expl" type="button">Explicación</button></li>
+                        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#primo-prueba" type="button">¡Pruébalo! 🧪</button></li>
+                    </ul>
+                    <div class="tab-content pt-3">
+                        <div class="tab-pane fade show active" id="primo-solucion"><pre><code><!-- El código se inyecta aquí desde JS, o se puede escribir estático --></code></pre></div>
+                        <div class="tab-pane fade" id="primo-expl"></div>
+                        <div class="tab-pane fade" id="primo-prueba">
+                            <div class="row g-2">
+                                <div class="col-sm"><input type="number" id="primoDesde" class="form-control" placeholder="Desde (ej. 1)"></div>
+                                <div class="col-sm"><input type="number" id="primoHasta" class="form-control" placeholder="Hasta (ej. 100)"></div>
+                            </div>
+                            <button id="runPrimo" class="btn btn-info w-100 mt-2 wave-btn">Ejecutar</button>
+                            <div class="result-area" id="primoResultado"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal 2: Serie Fibonacci -->
+    <div class="modal fade" id="fibonacciModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-warning">Solución: Serie Fibonacci</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="nav nav-tabs" role="tablist">
+                        <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#fibo-solucion">Solución</button></li>
+                        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#fibo-expl">Explicación</button></li>
+                        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#fibo-prueba">¡Pruébalo! 🧪</button></li>
+                    </ul>
+                    <div class="tab-content pt-3">
+                        <div class="tab-pane fade show active" id="fibo-solucion"><pre><code></code></pre></div>
+                         <div class="tab-pane fade" id="fibo-expl"></div>
+                        <div class="tab-pane fade" id="fibo-prueba">
+                            <input type="number" id="fiboLimite" class="form-control" placeholder="Límite (ej. 150)">
+                            <button id="runFibo" class="btn btn-warning w-100 mt-2 wave-btn text-dark">Ejecutar</button>
+                            <div class="result-area" id="fiboResultado"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+     <!-- Modal 3: IMC -->
+    <div class="modal fade" id="imcModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-success">Solución: Cálculo de IMC</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="nav nav-tabs" role="tablist">
+                        <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#imc-solucion">Solución</button></li>
+                        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#imc-expl">Explicación</button></li>
+                        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#imc-prueba">¡Pruébalo! 🧪</button></li>
+                    </ul>
+                    <div class="tab-content pt-3">
+                        <div class="tab-pane fade show active" id="imc-solucion"><pre><code></code></pre></div>
+                         <div class="tab-pane fade" id="imc-expl"></div>
+                        <div class="tab-pane fade" id="imc-prueba">
+                            <div class="row g-2">
+                                <div class="col-sm"><input type="number" id="imcPeso" class="form-control" placeholder="Peso (libras, ej. 165)"></div>
+                                <div class="col-sm"><input type="number" id="imcAltura" class="form-control" placeholder="Altura (metros, ej. 1.80)"></div>
+                            </div>
+                            <button id="runImc" class="btn btn-success w-100 mt-2 wave-btn">Ejecutar</button>
+                            <div class="result-area" id="imcResultado"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+     <!-- Modal 4: Palíndromo -->
+    <div class="modal fade" id="palindromoModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-danger">Solución: Palabra Palíndroma</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="nav nav-tabs" role="tablist">
+                        <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#pal-solucion">Solución</button></li>
+                        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#pal-expl">Explicación</button></li>
+                        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#pal-prueba">¡Pruébalo! 🧪</button></li>
+                    </ul>
+                    <div class="tab-content pt-3">
+                        <div class="tab-pane fade show active" id="pal-solucion"><pre><code></code></pre></div>
+                         <div class="tab-pane fade" id="pal-expl"></div>
+                        <div class="tab-pane fade" id="pal-prueba">
+                            <input type="text" id="palTexto" class="form-control" placeholder="Escribe algo (ej. anita lava la tina)">
+                            <button id="runPal" class="btn btn-danger w-100 mt-2 wave-btn">Ejecutar</button>
+                            <div class="result-area" id="palResultado"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5.3.3 JS Bundle (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Enlace a tu script personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>
